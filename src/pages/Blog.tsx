@@ -2,6 +2,13 @@ import { Link } from 'react-router-dom';
 
 const blogPages = [
   {
+    id: 'pistachios',
+    title: 'PistachiOS',
+    summary: 'A simple ARM operating system for the Raspberry Pi 3, built for the AArch64 architecture.',
+    path: '/blog/pistachios',
+    available: true,
+  },
+  {
     id: 'filenfoto',
     title: 'FilenFoto',
     summary: 'Architecture notes and engineering tradeoffs for FilenFoto.',
