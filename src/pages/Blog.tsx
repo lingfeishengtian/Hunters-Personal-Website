@@ -2,13 +2,6 @@ import { Link } from 'react-router-dom';
 
 const blogPages = [
   {
-    id: 'pistachios',
-    title: 'PistachiOS',
-    summary: 'A simple ARM operating system for the Raspberry Pi 3, built for the AArch64 architecture.',
-    path: '/blog/pistachios',
-    available: true,
-  },
-  {
     id: 'filenfoto',
     title: 'FilenFoto',
     summary: 'Architecture notes and engineering tradeoffs for FilenFoto.',
@@ -28,7 +21,21 @@ const blogPages = [
     summary: 'Reverse engineering, asset decryption, and runtime analysis of an iOS app with encrypted assets.',
     path: '/blog/encrypted-asset-decryption',
     available: true,
-  }
+  },
+  {
+    id: 'pc2lib2',
+    title: 'pc2lib2: Exploring PC² Bytecode',
+    summary: 'Decompiling PC² with Bytecode Viewer to trace contest initialization, profiles, problem data, and persistence into a Java automation tool.',
+    path: '/blog/pc2lib2',
+    available: true,
+  },
+  {
+    id: 'pistachios',
+    title: 'PistachiOS',
+    summary: 'An experimental C and AArch64 kernel exploring multicore startup, serial hardware, and timer interrupts on the Raspberry Pi 3.',
+    path: '/blog/pistachios',
+    available: true,
+  },
 ];
 
 const Blog = () => {
