@@ -20,9 +20,7 @@ const Home = () => {
       
       {/* Animated Description */}
       <div className={`text-xl md:text-2xl text-gray-300 max-w-2xl text-center transition-all duration-1000 ease-out delay-300 ${showDescription ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-        I’m Hunter, a software engineer building web applications, systems, and tools.
-        I enjoy exploring how software works and making it faster, more reliable,
-        and easier to use.
+        Software Engineer
       </div>
       
       {/* Navigation */}
